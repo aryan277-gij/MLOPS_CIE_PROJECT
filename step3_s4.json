@@ -1,0 +1,9 @@
+import subprocess
+import time
+
+while True:
+    print("Running training...")
+    subprocess.run(["python", "src/train.py"])
+    
+    print("Sleeping for 60 seconds...")
+    time.sleep(60)
