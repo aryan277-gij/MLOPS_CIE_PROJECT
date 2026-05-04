@@ -1,0 +1,22 @@
+{
+    "experiment_name": "ballotcast-voter-turnout-pct",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 6.4546912179210025,
+            "rmse": 7.577499580726814,
+            "r2": 0.6363215090531136,
+            "mape": 14.418259654790278
+        },
+        {
+            "name": "RandomForest",
+            "mae": 8.563219999999996,
+            "rmse": 10.014816913853194,
+            "r2": 0.3647395724280773,
+            "mape": 19.066963764074714
+        }
+    ],
+    "best_model": "LinearRegression",
+    "best_metric_name": "rmse",
+    "best_metric_value": 7.577499580726814
+}
